@@ -1,0 +1,68 @@
+{
+  "CartPole_SwingUp": {
+    "file": "data/CartPole_SwingUp.npz",
+    "bytes": 238371,
+    "sha256": "07dd1f841f520db570b282673f679809dfe918e9331a61e2a97a8c40ac5fe8c9",
+    "nx": 4,
+    "nu": 1,
+    "nc": 2,
+    "T_steps": 70,
+    "n_cal_total": 45,
+    "n_test_total": 60
+  },
+  "Acrobot_SwingUp": {
+    "file": "data/Acrobot_SwingUp.npz",
+    "bytes": 237355,
+    "sha256": "86a2b9e8d2623ba80c3626e7670d2fd77743cf9d3acda502f25c6ac2092d85dc",
+    "nx": 4,
+    "nu": 1,
+    "nc": 4,
+    "T_steps": 70,
+    "n_cal_total": 45,
+    "n_test_total": 60
+  },
+  "Planar_Quadrotor_Obstacle": {
+    "file": "data/Planar_Quadrotor_Obstacle.npz",
+    "bytes": 325994,
+    "sha256": "a370f49b26e824e7cb706ab18f572bb257f9b158a4614a4438b9dfd64431522e",
+    "nx": 6,
+    "nu": 2,
+    "nc": 3,
+    "T_steps": 65,
+    "n_cal_total": 45,
+    "n_test_total": 60
+  },
+  "CSTR_Thermal_Reactor": {
+    "file": "data/CSTR_Thermal_Reactor.npz",
+    "bytes": 99719,
+    "sha256": "c1378449c7d861592d1bfac0261d86e1cce1046c61fc7bae828d7cc9b3763696",
+    "nx": 2,
+    "nu": 1,
+    "nc": 2,
+    "T_steps": 55,
+    "n_cal_total": 45,
+    "n_test_total": 60
+  },
+  "Bicycle_LaneChange": {
+    "file": "data/Bicycle_LaneChange.npz",
+    "bytes": 197020,
+    "sha256": "323e232e53c230ec8e27247951a53f16b1f5d24eb2d4901dc28f6066af5ea4ac",
+    "nx": 4,
+    "nu": 2,
+    "nc": 3,
+    "T_steps": 58,
+    "n_cal_total": 45,
+    "n_test_total": 60
+  },
+  "Spacecraft_Attitude_Slew": {
+    "file": "data/Spacecraft_Attitude_Slew.npz",
+    "bytes": 326724,
+    "sha256": "8ba7cbc67c15f829d88cd127deacb1694e318c12f37749bd596bdbfe848b797f",
+    "nx": 6,
+    "nu": 3,
+    "nc": 6,
+    "T_steps": 65,
+    "n_cal_total": 45,
+    "n_test_total": 60
+  }
+}

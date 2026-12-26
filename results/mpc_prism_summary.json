@@ -1,0 +1,616 @@
+{
+  "engine": "BW-MPC-PRISM (Canonical 6-Domain Constrained Nonlinear Control & Conformal Tube-MPC Benchmark)",
+  "total_wall_sec": 1692.41,
+  "domains": [
+    "CartPole_SwingUp",
+    "Acrobot_SwingUp",
+    "Planar_Quadrotor_Obstacle",
+    "CSTR_Thermal_Reactor",
+    "Bicycle_LaneChange",
+    "Spacecraft_Attitude_Slew"
+  ],
+  "tiers": [
+    "low",
+    "med",
+    "high"
+  ],
+  "n_test_episodes_per_method": 360,
+  "n_total_simulations": 2520,
+  "conformal_calibration": {
+    "CartPole_SwingUp": {
+      "delta_conf": [
+        0.01895,
+        0.01859
+      ],
+      "cal_viol_rate_pct": 0.0
+    },
+    "Acrobot_SwingUp": {
+      "delta_conf": [
+        0.20238,
+        0.23136,
+        3.27443,
+        2.17625
+      ],
+      "cal_viol_rate_pct": 35.56
+    },
+    "Planar_Quadrotor_Obstacle": {
+      "delta_conf": [
+        0.2256,
+        0.04067,
+        0.13484
+      ],
+      "cal_viol_rate_pct": 28.89
+    },
+    "CSTR_Thermal_Reactor": {
+      "delta_conf": [
+        0.19046,
+        0.03246
+      ],
+      "cal_viol_rate_pct": 0.0
+    },
+    "Bicycle_LaneChange": {
+      "delta_conf": [
+        0.22037,
+        0.38762,
+        0.48207
+      ],
+      "cal_viol_rate_pct": 0.0
+    },
+    "Spacecraft_Attitude_Slew": {
+      "delta_conf": [
+        0.13219,
+        0.11426,
+        0.12697,
+        0.1306,
+        0.13926,
+        0.13201
+      ],
+      "cal_viol_rate_pct": 0.0
+    }
+  },
+  "macro_6domain": {
+    "BW_MPC_PRISM": {
+      "macro_mean_cost": 420.575,
+      "macro_median_cost": 424.453,
+      "macro_goal_success_pct": 69.17,
+      "macro_safety_viol_pct": 5.55,
+      "macro_safe_success_pct": 69.17,
+      "macro_mean_max_viol": 0.08964,
+      "mean_step_ms": 46.579
+    },
+    "Abl_NoConformalTube": {
+      "macro_mean_cost": 377.194,
+      "macro_median_cost": 370.308,
+      "macro_goal_success_pct": 76.94,
+      "macro_safety_viol_pct": 60.0,
+      "macro_safe_success_pct": 35.28,
+      "macro_mean_max_viol": 0.09738,
+      "mean_step_ms": 45.74
+    },
+    "Vanilla_iLQR": {
+      "macro_mean_cost": 361.057,
+      "macro_median_cost": 358.512,
+      "macro_goal_success_pct": 79.45,
+      "macro_safety_viol_pct": 60.83,
+      "macro_safe_success_pct": 34.72,
+      "macro_mean_max_viol": 0.39416,
+      "mean_step_ms": 44.311
+    },
+    "MPPI": {
+      "macro_mean_cost": 511.754,
+      "macro_median_cost": 531.727,
+      "macro_goal_success_pct": 28.33,
+      "macro_safety_viol_pct": 33.06,
+      "macro_safe_success_pct": 14.16,
+      "macro_mean_max_viol": 0.06765,
+      "mean_step_ms": 23.828
+    },
+    "CEM_MPC": {
+      "macro_mean_cost": 489.899,
+      "macro_median_cost": 485.38,
+      "macro_goal_success_pct": 46.39,
+      "macro_safety_viol_pct": 49.16,
+      "macro_safe_success_pct": 19.45,
+      "macro_mean_max_viol": 0.10346,
+      "mean_step_ms": 45.544
+    },
+    "LQR": {
+      "macro_mean_cost": 4494.87,
+      "macro_median_cost": 289.721,
+      "macro_goal_success_pct": 54.72,
+      "macro_safety_viol_pct": 68.05,
+      "macro_safe_success_pct": 11.95,
+      "macro_mean_max_viol": 4.11802,
+      "mean_step_ms": 0.126
+    },
+    "Tuned_PID": {
+      "macro_mean_cost": 1683.443,
+      "macro_median_cost": 444.56,
+      "macro_goal_success_pct": 46.39,
+      "macro_safety_viol_pct": 51.39,
+      "macro_safe_success_pct": 13.34,
+      "macro_mean_max_viol": 2.6932,
+      "mean_step_ms": 0.148
+    }
+  },
+  "by_domain": {
+    "CartPole_SwingUp": {
+      "BW_MPC_PRISM": {
+        "mean_cost": 555.012,
+        "median_cost": 685.035,
+        "goal_success_pct": 100.0,
+        "safety_viol_pct": 0.0,
+        "safe_success_pct": 100.0,
+        "mean_max_viol": 0.0,
+        "mean_step_ms": 44.579
+      },
+      "Abl_NoConformalTube": {
+        "mean_cost": 555.012,
+        "median_cost": 685.035,
+        "goal_success_pct": 100.0,
+        "safety_viol_pct": 0.0,
+        "safe_success_pct": 100.0,
+        "mean_max_viol": 0.0,
+        "mean_step_ms": 43.134
+      },
+      "Vanilla_iLQR": {
+        "mean_cost": 555.032,
+        "median_cost": 685.034,
+        "goal_success_pct": 100.0,
+        "safety_viol_pct": 0.0,
+        "safe_success_pct": 100.0,
+        "mean_max_viol": 0.0,
+        "mean_step_ms": 41.784
+      },
+      "MPPI": {
+        "mean_cost": 654.966,
+        "median_cost": 748.303,
+        "goal_success_pct": 20.0,
+        "safety_viol_pct": 8.33,
+        "safe_success_pct": 20.0,
+        "mean_max_viol": 0.00333,
+        "mean_step_ms": 22.77
+      },
+      "CEM_MPC": {
+        "mean_cost": 643.922,
+        "median_cost": 774.554,
+        "goal_success_pct": 20.0,
+        "safety_viol_pct": 8.33,
+        "safe_success_pct": 20.0,
+        "mean_max_viol": 0.00443,
+        "mean_step_ms": 43.396
+      },
+      "LQR": {
+        "mean_cost": 18436.743,
+        "median_cost": 94.831,
+        "goal_success_pct": 65.0,
+        "safety_viol_pct": 43.33,
+        "safe_success_pct": 55.0,
+        "mean_max_viol": 11.46126,
+        "mean_step_ms": 0.195
+      },
+      "Tuned_PID": {
+        "mean_cost": 466.508,
+        "median_cost": 181.182,
+        "goal_success_pct": 65.0,
+        "safety_viol_pct": 5.0,
+        "safe_success_pct": 61.67,
+        "mean_max_viol": 0.00951,
+        "mean_step_ms": 0.146
+      }
+    },
+    "Acrobot_SwingUp": {
+      "BW_MPC_PRISM": {
+        "mean_cost": 721.832,
+        "median_cost": 625.346,
+        "goal_success_pct": 6.67,
+        "safety_viol_pct": 33.33,
+        "safe_success_pct": 6.67,
+        "mean_max_viol": 0.53781,
+        "mean_step_ms": 59.406
+      },
+      "Abl_NoConformalTube": {
+        "mean_cost": 527.677,
+        "median_cost": 364.567,
+        "goal_success_pct": 30.0,
+        "safety_viol_pct": 53.33,
+        "safe_success_pct": 20.0,
+        "mean_max_viol": 0.38244,
+        "mean_step_ms": 55.001
+      },
+      "Vanilla_iLQR": {
+        "mean_cost": 495.859,
+        "median_cost": 364.553,
+        "goal_success_pct": 31.67,
+        "safety_viol_pct": 58.33,
+        "safe_success_pct": 16.67,
+        "mean_max_viol": 0.87794,
+        "mean_step_ms": 54.652
+      },
+      "MPPI": {
+        "mean_cost": 982.403,
+        "median_cost": 1007.525,
+        "goal_success_pct": 3.33,
+        "safety_viol_pct": 35.0,
+        "safe_success_pct": 3.33,
+        "mean_max_viol": 0.31586,
+        "mean_step_ms": 31.427
+      },
+      "CEM_MPC": {
+        "mean_cost": 985.277,
+        "median_cost": 835.502,
+        "goal_success_pct": 11.67,
+        "safety_viol_pct": 68.33,
+        "safe_success_pct": 6.67,
+        "mean_max_viol": 0.51799,
+        "mean_step_ms": 62.623
+      },
+      "LQR": {
+        "mean_cost": 6794.918,
+        "median_cost": 482.882,
+        "goal_success_pct": 21.67,
+        "safety_viol_pct": 65.0,
+        "safe_success_pct": 16.67,
+        "mean_max_viol": 11.70215,
+        "mean_step_ms": 0.207
+      },
+      "Tuned_PID": {
+        "mean_cost": 8279.427,
+        "median_cost": 1151.216,
+        "goal_success_pct": 21.67,
+        "safety_viol_pct": 76.67,
+        "safe_success_pct": 16.67,
+        "mean_max_viol": 14.80836,
+        "mean_step_ms": 0.118
+      }
+    },
+    "Planar_Quadrotor_Obstacle": {
+      "BW_MPC_PRISM": {
+        "mean_cost": 501.608,
+        "median_cost": 503.438,
+        "goal_success_pct": 100.0,
+        "safety_viol_pct": 0.0,
+        "safe_success_pct": 100.0,
+        "mean_max_viol": 0.0,
+        "mean_step_ms": 47.067
+      },
+      "Abl_NoConformalTube": {
+        "mean_cost": 465.91,
+        "median_cost": 467.262,
+        "goal_success_pct": 100.0,
+        "safety_viol_pct": 100.0,
+        "safe_success_pct": 0.0,
+        "mean_max_viol": 0.09466,
+        "mean_step_ms": 45.346
+      },
+      "Vanilla_iLQR": {
+        "mean_cost": 431.399,
+        "median_cost": 426.075,
+        "goal_success_pct": 100.0,
+        "safety_viol_pct": 100.0,
+        "safe_success_pct": 0.0,
+        "mean_max_viol": 0.50951,
+        "mean_step_ms": 44.774
+      },
+      "MPPI": {
+        "mean_cost": 668.172,
+        "median_cost": 682.376,
+        "goal_success_pct": 21.67,
+        "safety_viol_pct": 70.0,
+        "safe_success_pct": 5.0,
+        "mean_max_viol": 0.05501,
+        "mean_step_ms": 23.358
+      },
+      "CEM_MPC": {
+        "mean_cost": 558.827,
+        "median_cost": 563.956,
+        "goal_success_pct": 81.67,
+        "safety_viol_pct": 85.0,
+        "safe_success_pct": 8.33,
+        "mean_max_viol": 0.06032,
+        "mean_step_ms": 44.481
+      },
+      "LQR": {
+        "mean_cost": 1043.174,
+        "median_cost": 475.547,
+        "goal_success_pct": 93.33,
+        "safety_viol_pct": 100.0,
+        "safe_success_pct": 0.0,
+        "mean_max_viol": 0.5638,
+        "mean_step_ms": 0.097
+      },
+      "Tuned_PID": {
+        "mean_cost": 559.305,
+        "median_cost": 548.127,
+        "goal_success_pct": 90.0,
+        "safety_viol_pct": 100.0,
+        "safe_success_pct": 0.0,
+        "mean_max_viol": 0.51502,
+        "mean_step_ms": 0.229
+      }
+    },
+    "CSTR_Thermal_Reactor": {
+      "BW_MPC_PRISM": {
+        "mean_cost": 13.643,
+        "median_cost": 13.262,
+        "goal_success_pct": 98.33,
+        "safety_viol_pct": 0.0,
+        "safe_success_pct": 98.33,
+        "mean_max_viol": 0.0,
+        "mean_step_ms": 40.278
+      },
+      "Abl_NoConformalTube": {
+        "mean_cost": 13.572,
+        "median_cost": 13.224,
+        "goal_success_pct": 98.33,
+        "safety_viol_pct": 6.67,
+        "safe_success_pct": 91.67,
+        "mean_max_viol": 0.00208,
+        "mean_step_ms": 39.542
+      },
+      "Vanilla_iLQR": {
+        "mean_cost": 13.572,
+        "median_cost": 13.224,
+        "goal_success_pct": 98.33,
+        "safety_viol_pct": 6.67,
+        "safe_success_pct": 91.67,
+        "mean_max_viol": 0.00195,
+        "mean_step_ms": 37.869
+      },
+      "MPPI": {
+        "mean_cost": 18.921,
+        "median_cost": 18.319,
+        "goal_success_pct": 20.0,
+        "safety_viol_pct": 1.67,
+        "safe_success_pct": 18.33,
+        "mean_max_viol": 0.0002,
+        "mean_step_ms": 20.717
+      },
+      "CEM_MPC": {
+        "mean_cost": 15.899,
+        "median_cost": 15.855,
+        "goal_success_pct": 63.33,
+        "safety_viol_pct": 6.67,
+        "safe_success_pct": 58.33,
+        "mean_max_viol": 0.00203,
+        "mean_step_ms": 39.583
+      },
+      "LQR": {
+        "mean_cost": 22.93,
+        "median_cost": 23.264,
+        "goal_success_pct": 0.0,
+        "safety_viol_pct": 0.0,
+        "safe_success_pct": 0.0,
+        "mean_max_viol": 0.0,
+        "mean_step_ms": 0.099
+      },
+      "Tuned_PID": {
+        "mean_cost": 107.757,
+        "median_cost": 108.127,
+        "goal_success_pct": 0.0,
+        "safety_viol_pct": 0.0,
+        "safe_success_pct": 0.0,
+        "mean_max_viol": 0.0,
+        "mean_step_ms": 0.123
+      }
+    },
+    "Bicycle_LaneChange": {
+      "BW_MPC_PRISM": {
+        "mean_cost": 627.72,
+        "median_cost": 625.251,
+        "goal_success_pct": 100.0,
+        "safety_viol_pct": 0.0,
+        "safe_success_pct": 100.0,
+        "mean_max_viol": 0.0,
+        "mean_step_ms": 38.476
+      },
+      "Abl_NoConformalTube": {
+        "mean_cost": 601.723,
+        "median_cost": 601.21,
+        "goal_success_pct": 100.0,
+        "safety_viol_pct": 100.0,
+        "safe_success_pct": 0.0,
+        "mean_max_viol": 0.07725,
+        "mean_step_ms": 39.97
+      },
+      "Vanilla_iLQR": {
+        "mean_cost": 572.261,
+        "median_cost": 571.893,
+        "goal_success_pct": 100.0,
+        "safety_viol_pct": 100.0,
+        "safe_success_pct": 0.0,
+        "mean_max_viol": 0.81667,
+        "mean_step_ms": 36.241
+      },
+      "MPPI": {
+        "mean_cost": 630.213,
+        "median_cost": 629.005,
+        "goal_success_pct": 100.0,
+        "safety_viol_pct": 66.67,
+        "safe_success_pct": 33.33,
+        "mean_max_viol": 0.02824,
+        "mean_step_ms": 19.275
+      },
+      "CEM_MPC": {
+        "mean_cost": 625.376,
+        "median_cost": 622.534,
+        "goal_success_pct": 100.0,
+        "safety_viol_pct": 78.33,
+        "safe_success_pct": 21.67,
+        "mean_max_viol": 0.03018,
+        "mean_step_ms": 36.561
+      },
+      "LQR": {
+        "mean_cost": 573.042,
+        "median_cost": 571.294,
+        "goal_success_pct": 100.0,
+        "safety_viol_pct": 100.0,
+        "safe_success_pct": 0.0,
+        "mean_max_viol": 0.82007,
+        "mean_step_ms": 0.082
+      },
+      "Tuned_PID": {
+        "mean_cost": 583.589,
+        "median_cost": 583.034,
+        "goal_success_pct": 100.0,
+        "safety_viol_pct": 100.0,
+        "safe_success_pct": 0.0,
+        "mean_max_viol": 0.81698,
+        "mean_step_ms": 0.181
+      }
+    },
+    "Spacecraft_Attitude_Slew": {
+      "BW_MPC_PRISM": {
+        "mean_cost": 103.633,
+        "median_cost": 94.384,
+        "goal_success_pct": 10.0,
+        "safety_viol_pct": 0.0,
+        "safe_success_pct": 10.0,
+        "mean_max_viol": 0.0,
+        "mean_step_ms": 49.669
+      },
+      "Abl_NoConformalTube": {
+        "mean_cost": 99.27,
+        "median_cost": 90.55,
+        "goal_success_pct": 33.33,
+        "safety_viol_pct": 100.0,
+        "safe_success_pct": 0.0,
+        "mean_max_viol": 0.02788,
+        "mean_step_ms": 51.448
+      },
+      "Vanilla_iLQR": {
+        "mean_cost": 98.217,
+        "median_cost": 90.294,
+        "goal_success_pct": 46.67,
+        "safety_viol_pct": 100.0,
+        "safe_success_pct": 0.0,
+        "mean_max_viol": 0.15887,
+        "mean_step_ms": 50.544
+      },
+      "MPPI": {
+        "mean_cost": 115.846,
+        "median_cost": 104.836,
+        "goal_success_pct": 5.0,
+        "safety_viol_pct": 16.67,
+        "safe_success_pct": 5.0,
+        "mean_max_viol": 0.00324,
+        "mean_step_ms": 25.422
+      },
+      "CEM_MPC": {
+        "mean_cost": 110.094,
+        "median_cost": 99.876,
+        "goal_success_pct": 1.67,
+        "safety_viol_pct": 48.33,
+        "safe_success_pct": 1.67,
+        "mean_max_viol": 0.00581,
+        "mean_step_ms": 46.618
+      },
+      "LQR": {
+        "mean_cost": 98.413,
+        "median_cost": 90.508,
+        "goal_success_pct": 48.33,
+        "safety_viol_pct": 100.0,
+        "safe_success_pct": 0.0,
+        "mean_max_viol": 0.16082,
+        "mean_step_ms": 0.078
+      },
+      "Tuned_PID": {
+        "mean_cost": 104.07,
+        "median_cost": 95.673,
+        "goal_success_pct": 1.67,
+        "safety_viol_pct": 26.67,
+        "safe_success_pct": 1.67,
+        "mean_max_viol": 0.00935,
+        "mean_step_ms": 0.09
+      }
+    }
+  },
+  "paired_wilcoxon_360_cost": {
+    "Abl_NoConformalTube": {
+      "W": 19,
+      "T": 61,
+      "L": 280,
+      "mean_delta": 43.3806,
+      "p_two_sided": 9.456449222618658e-40
+    },
+    "Vanilla_iLQR": {
+      "W": 44,
+      "T": 3,
+      "L": 313,
+      "mean_delta": 59.5179,
+      "p_two_sided": 6.183190571785427e-47
+    },
+    "MPPI": {
+      "W": 333,
+      "T": 0,
+      "L": 27,
+      "mean_delta": -91.1788,
+      "p_two_sided": 3.0229610197547107e-49
+    },
+    "CEM_MPC": {
+      "W": 310,
+      "T": 0,
+      "L": 50,
+      "mean_delta": -69.3245,
+      "p_two_sided": 9.75571272330134e-39
+    },
+    "LQR": {
+      "W": 131,
+      "T": 0,
+      "L": 229,
+      "mean_delta": -4074.2955,
+      "p_two_sided": 0.0007881119238702177
+    },
+    "Tuned_PID": {
+      "W": 240,
+      "T": 0,
+      "L": 120,
+      "mean_delta": -1262.8683,
+      "p_two_sided": 6.681864065071455e-11
+    }
+  },
+  "paired_wilcoxon_360_max_violation": {
+    "Abl_NoConformalTube": {
+      "W": 199,
+      "T": 145,
+      "L": 16,
+      "mean_delta": -0.0077,
+      "p_two_sided": 3.3566875948930975e-20
+    },
+    "Vanilla_iLQR": {
+      "W": 217,
+      "T": 141,
+      "L": 2,
+      "mean_delta": -0.3045,
+      "p_two_sided": 3.137855966409474e-35
+    },
+    "MPPI": {
+      "W": 104,
+      "T": 239,
+      "L": 17,
+      "mean_delta": 0.022,
+      "p_two_sided": 7.24646011602978e-07
+    },
+    "CEM_MPC": {
+      "W": 164,
+      "T": 183,
+      "L": 13,
+      "mean_delta": -0.0138,
+      "p_two_sided": 2.2939014767890573e-17
+    },
+    "LQR": {
+      "W": 245,
+      "T": 115,
+      "L": 0,
+      "mean_delta": -4.0284,
+      "p_two_sided": 6.095189099299351e-42
+    },
+    "Tuned_PID": {
+      "W": 185,
+      "T": 175,
+      "L": 0,
+      "mean_delta": -2.6036,
+      "p_two_sided": 4.137911583731519e-32
+    }
+  }
+}
